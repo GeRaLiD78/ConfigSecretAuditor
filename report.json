@@ -1,0 +1,38 @@
+[
+  {
+    "file": "testdata/.env",
+    "key": "DB_PASSWORD",
+    "value": "qwerty",
+    "risk": "high",
+    "comments": [
+      "Длина менее 8 символов",
+      "Найден в словаре"
+    ]
+  },
+  {
+    "file": "testdata/.env",
+    "key": "API_KEY",
+    "value": "StrongP@ss123",
+    "risk": "low",
+    "comments": []
+  },
+  {
+    "file": "testdata/.env",
+    "key": "SECRET_TOKEN",
+    "value": "Password123",
+    "risk": "medium",
+    "comments": [
+      "Отсутствуют некоторые классы символов"
+    ]
+  },
+  {
+    "file": "testdata/config.json",
+    "key": "database.password",
+    "value": "qwerty",
+    "risk": "high",
+    "comments": [
+      "Длина менее 8 символов",
+      "Найден в словаре"
+    ]
+  }
+]

@@ -16,10 +16,22 @@ python config_secret_auditor.py -p testdata
 ## Доступные аргументы:
 Аргумент	         Описание
 -p, --path	         Путь к директории или файлу (обязательный)
--o, --output	     Сохранить отчёт в JSON-файл
--v, --verbose	     Подробный вывод (показывать файлы без секретов)
+-o, --output	       Сохранить отчёт в JSON-файл
+-v, --verbose	       Подробный вывод (показывать файлы без секретов)
 --no-color	         Отключить цветной вывод
 --help	             Вывести справку
+
+## Команды для проверки
+№ Команда	                                                    Что проверяет
+1	python config_secret_auditor.py -p testdata	                Базовое сканирование папки
+2	python config_secret_auditor.py -p testdata/.env	          Сканирование .env файла
+3	python config_secret_auditor.py -p testdata/config.json	    Сканирование JSON
+4	python config_secret_auditor.py -p testdata/my_config.yml	  Сканирование YAML
+5	python config_secret_auditor.py -p testdata -v	            Подробный режим
+6	python config_secret_auditor.py -p testdata -o report.json	Экспорт в JSON
+7	python config_secret_auditor.py -p testdata --no-color	    Отключение цветов
+8	python config_secret_auditor.py -p /not/exist	              Обработка ошибок
+9	python config_secret_auditor.py --help	                    Справка
 
 ## Пример вывода:
 Файл: testdata/.env

@@ -1,0 +1,11 @@
+{
+  "database": {
+    "password": "qwerty"
+  },
+  "api": {
+    "key": "StrongP@ss123"
+  },
+  "auth": {
+    "token": "Password123"
+  }
+}

@@ -1,38 +1,52 @@
 [
   {
-    "file": "testdata/.env",
+    "path": "testdata\\.env",
     "key": "DB_PASSWORD",
-    "value": "qwerty",
-    "risk": "high",
-    "comments": [
-      "Длина менее 8 символов",
-      "Найден в словаре"
-    ]
+    "value": "qwerty"
   },
   {
-    "file": "testdata/.env",
+    "path": "testdata\\.env",
     "key": "API_KEY",
-    "value": "StrongP@ss123",
-    "risk": "low",
-    "comments": []
+    "value": "StrongP@ss123"
   },
   {
-    "file": "testdata/.env",
+    "path": "testdata\\.env",
     "key": "SECRET_TOKEN",
-    "value": "Password123",
-    "risk": "medium",
-    "comments": [
-      "Отсутствуют некоторые классы символов"
-    ]
+    "value": "Password123"
   },
   {
-    "file": "testdata/config.json",
+    "path": "testdata\\config.json",
     "key": "database.password",
-    "value": "qwerty",
-    "risk": "high",
-    "comments": [
-      "Длина менее 8 символов",
-      "Найден в словаре"
-    ]
+    "value": "qwerty"
+  },
+  {
+    "path": "testdata\\config.json",
+    "key": "api.key",
+    "value": "StrongP@ss123"
+  },
+  {
+    "path": "testdata\\config.json",
+    "key": "auth.token",
+    "value": "Password123"
+  },
+  {
+    "path": "testdata\\my_config.yml",
+    "key": "app.admin.password",
+    "value": "admin123"
+  },
+  {
+    "path": "testdata\\my_config.yml",
+    "key": "app.database.password",
+    "value": "secret123"
+  },
+  {
+    "path": "testdata\\my_config.yml",
+    "key": "app.api.keys[0].key",
+    "value": "simple-key"
+  },
+  {
+    "path": "testdata\\my_config.yml",
+    "key": "app.api.keys[1].key",
+    "value": "MyVeryStrong_SecretKey_2024!"
   }
 ]

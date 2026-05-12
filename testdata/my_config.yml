@@ -1,0 +1,14 @@
+# Конфигурация приложения
+app:
+  name: "TestApp"
+  admin:
+    username: admin
+    password: admin123
+  database:
+    host: localhost
+    port: 5432
+    password: secret123
+  api:
+    keys:
+      - key: "simple-key"
+      - key: "MyVeryStrong_SecretKey_2024!"
